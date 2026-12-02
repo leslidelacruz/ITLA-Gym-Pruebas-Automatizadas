@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · Itla Gym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="login-pagina">
+  <main class="login-tarjeta">
+    <div class="marca-login">
+      <span class="marca-sello" aria-hidden="true">I</span>
+      <div><strong>Itla Gym</strong><small>Gestión del gimnasio</small></div>
+    </div>
+    <h1>Iniciar sesión</h1>
+    <p class="suave">Ingresa tus credenciales para continuar.</p>
+    <form id="form-login" novalidate>
+      <div class="campo">
+        <label for="usuario">Usuario</label>
+        <input id="usuario" name="usuario" type="text" maxlength="30" autocomplete="username">
+      </div>
+      <div class="campo">
+        <label for="clave">Contraseña</label>
+        <input id="clave" name="clave" type="password" maxlength="100" autocomplete="current-password">
+      </div>
+      <p class="error-form" id="error-login" role="alert" hidden></p>
+      <button type="submit" class="btn" id="btn-entrar">Entrar</button>
+    </form>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>
